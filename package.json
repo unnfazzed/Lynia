@@ -21,9 +21,9 @@
     "db:seed": "pnpm --filter @lynia/api seed"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "dependency-cruiser": "^18.7.0",
-    "turbo": "^2.11.10",
+    "@types/node": "^26.6.6",
+    "dependency-cruiser": "^18.9.0",
+    "turbo": "^2.11.13",
     "typescript": "^6.0.3"
   },
   "pnpm": {
